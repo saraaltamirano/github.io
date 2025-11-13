@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sara Altamirano Ortega | Research</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Responsible AI, algorithmic fairness, digital health, governance.">
+  <style>
+    :root { --bg:#ffffff; --fg:#111; --muted:#555; --link:#0b57d0; --card:#f6f8fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif; color:var(--fg); background:var(--bg); }
+    header { max-width:980px; margin:auto; padding:40px 20px 10px; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    .tagline { color:var(--muted); margin:0 0 18px; }
+    nav { display:flex; gap:16px; flex-wrap:wrap; margin:8px 0 24px; }
+    nav a { text-decoration:none; color:var(--link); font-weight:600; }
+    main { max-width:980px; margin:auto; padding:0 20px 60px; }
+    section { margin:28px 0; padding:20px; background:var(--card); border-radius:14px; }
+    h2 { margin:0 0 12px; font-size:20px; }
+    ul { margin:0; padding-left:18px; }
+    .grid { display:grid; gap:14px; }
+    @media (min-width:800px){ .grid.two { grid-template-columns:1fr 1fr; } }
+    .meta { color:var(--muted); font-size:14px; }
+    .btn { display:inline-block; padding:10px 14px; border-radius:10px; border:1px solid #dde3ea; background:#fff; text-decoration:none; color:var(--fg); }
+    footer { max-width:980px; margin:auto; padding:20px; color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sara E. Altamirano Ortega</h1>
+    <p class="tagline">Responsible AI and governance, algorithmic fairness, digital health, public interest technology</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="grid two">
+      <div>
+        <h2>About</h2>
+        <p>PhD candidate, Informatics Institute, University of Amsterdam. My work examines how algorithmic fairness principles are translated from technical design into institutional practice, with a focus on public health and governance. I combine computational audits with qualitative inquiry to support trustworthy AI for the public sphere.</p>
+        <p class="meta">Keywords: algorithmic fairness, responsible AI, governance, media and democracy, digital health</p>
+      </div>
+      <div>
+        <h2>Now</h2>
+        <ul>
+          <li>AIES 2025 paper on ML and public health fairness</li>
+          <li>F2A framework validation in HealthEmove</li>
+          <li>Preparing postdoc applications in AI, media, and democracy</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Selected publications</h2>
+      <ul>
+        <li><strong>Machine Learning and Public Health: Identifying and Mitigating Algorithmic Bias through a Systematic Review</strong>. AIES 2025. <a href="#">link</a></li>
+        <li><strong>Identifying Multivariate Disease Trajectories and Potential Phenotypes of Early Knee Osteoarthritis</strong>. PLOS ONE 2023. <a href="https://doi.org/10.1371/journal.pone.0283717">doi</a></li>
+        <li><strong>Mobile Application for Celiac Disease Patients’ Wellness and Support</strong>. MobiHealth 2019. <a href="https://doi.org/10.1007/978-3-030-49289-2_2">doi</a></li>
+      </ul>
+    </section>
+
+    <section id="talks">
+      <h2>Talks and events</h2>
+      <ul>
+        <li>AIES 2025, Madrid. Paper presentation</li>
+        <li>AlgoSoc Health Meetup 2025, Amsterdam. Invited talk</li>
+        <li>WHIG 2025, Amsterdam. Invited talk</li>
+      </ul>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul>
+        <li>TA: Fundamentals of Data Science; FACT-AI at UvA</li>
+        <li>Adjunct professor: Leadership, E-Marketing, Cross-Cultural Management</li>
+      </ul>
+    </section>
+
+    <section id="cv">
+      <h2>CV</h2>
+      <a class="btn" href="cv/Sara_Altamirano_CV.pdf">Download CV</a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:s.e.altamirano@uva.nl">s.e.altamirano@uva.nl</a> • LinkedIn: <a href="https://linkedin.com/in/saraaltamirano">saraaltamirano</a></p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Sara E. Altamirano Ortega
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
